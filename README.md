@@ -4,6 +4,7 @@
  - .NET 6
  - .NET 8
  - .NET 10
+ - .NET 11
 
 ## Overall 
 
